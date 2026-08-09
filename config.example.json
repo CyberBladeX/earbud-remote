@@ -1,0 +1,6 @@
+{
+  "token": "replace-with-a-long-random-secret",
+  "allowed_network": "10.0.0.0/24",
+  "port": 8765,
+  "bluetooth_off_seconds": 2.0
+}
